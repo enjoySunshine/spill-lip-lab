@@ -1,0 +1,276 @@
+{
+  "grid": {
+    "cols": 4,
+    "rows": 3,
+    "heights": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      1,
+      3,
+      5,
+      9,
+      9,
+      9,
+      9
+    ]
+  },
+  "posts": [
+    {
+      "x": 0,
+      "y": 0,
+      "h": 9,
+      "role": "rim",
+      "edge": true
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "h": 9,
+      "role": "rim",
+      "edge": true
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "h": 9,
+      "role": "rim",
+      "edge": true
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "h": 9,
+      "role": "rim",
+      "edge": true
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "h": 9,
+      "role": "rim",
+      "edge": true
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "h": 1,
+      "role": "basin",
+      "edge": false
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "h": 3,
+      "role": "connect",
+      "edge": false
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "h": 5,
+      "role": "lip",
+      "edge": true
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "h": 9,
+      "role": "rim",
+      "edge": true
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "h": 9,
+      "role": "rim",
+      "edge": true
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "h": 9,
+      "role": "rim",
+      "edge": true
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "h": 9,
+      "role": "rim",
+      "edge": true
+    }
+  ],
+  "basin": {
+    "x": 1,
+    "y": 1,
+    "h": 1
+  },
+  "connectPost": {
+    "x": 2,
+    "y": 1,
+    "h": 3
+  },
+  "lip": {
+    "x": 3,
+    "y": 1,
+    "h": 5
+  },
+  "connectLevel": 3,
+  "spillLevel": 5,
+  "outlet": {
+    "x": 3,
+    "y": 1,
+    "h": 5,
+    "cost": 5
+  },
+  "exitPath": [
+    {
+      "x": 1,
+      "y": 1,
+      "h": 1
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "h": 3
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "h": 5
+    }
+  ],
+  "minimax": [
+    {
+      "x": 1,
+      "y": 1,
+      "h": 1,
+      "passLevel": 1
+    },
+    {
+      "x": 0,
+      "y": 1,
+      "h": 9,
+      "passLevel": 9
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "h": 3,
+      "passLevel": 3
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "h": 9,
+      "passLevel": 9
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "h": 9,
+      "passLevel": 9
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "h": 5,
+      "passLevel": 5
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "h": 9,
+      "passLevel": 9
+    },
+    {
+      "x": 2,
+      "y": 2,
+      "h": 9,
+      "passLevel": 9
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "h": 9,
+      "passLevel": 9
+    },
+    {
+      "x": 3,
+      "y": 2,
+      "h": 9,
+      "passLevel": 9
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "h": 9,
+      "passLevel": 9
+    },
+    {
+      "x": 0,
+      "y": 2,
+      "h": 9,
+      "passLevel": 9
+    }
+  ],
+  "depthsAtSpill": [
+    {
+      "x": 1,
+      "y": 1,
+      "h": 1,
+      "depth": 4
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "h": 3,
+      "depth": 2
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "h": 5,
+      "depth": 0
+    }
+  ],
+  "depthBasin": 4,
+  "depthConnect": 2,
+  "depthLip": 0,
+  "wettedAtConnect": [
+    "1,1",
+    "2,1"
+  ],
+  "wettedAtSpill": [
+    "1,1",
+    "2,1",
+    "3,1"
+  ],
+  "riseAfterConnect": 2,
+  "rim9StaysDry": [
+    "0,0",
+    "1,0",
+    "2,0",
+    "3,0",
+    "0,1",
+    "0,2",
+    "1,2",
+    "2,2",
+    "3,2"
+  ],
+  "sheet": [
+    "洼底的桩：坐标 1、1，桩高 1",
+    "连成一片时的水面：3（刚好没过 2、1 桩顶，两根桩连成一片）",
+    "漫出时的水面：5；出口桩 3、1（坎高 5）",
+    "两处水深：1、1 上水深 4；2、1 上水深 2"
+  ],
+  "contourLevels": [
+    2,
+    3,
+    4,
+    5
+  ]
+}

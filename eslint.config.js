@@ -9,5 +9,6 @@ export default defineConfig([
   {files: ["test/**/*.js", "vitest.config.js"], languageOptions: {globals: globals.node}},
   {languageOptions: {ecmaVersion: 2019, sourceType: "module"}},
   {rules: {"no-cond-assign": 0, "no-constant-condition": 0, "no-sparse-arrays": 0, "no-unexpected-multiline": 0, "comma-dangle": ["error","never"], "semi": [2,"always"]}},
-  {files: ["rollup.config.js", "vitest.config.js"], languageOptions: {ecmaVersion: 2026}}
+  {files: ["rollup.config.js", "vitest.config.js"], languageOptions: {ecmaVersion: 2026}},
+  {files: ["scene/**/*.{js,mjs}"], languageOptions: {globals: globals.node, ecmaVersion: 2022, sourceType: "module"}}
 ]);

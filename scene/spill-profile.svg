@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 600" width="1040" height="600" role="img" aria-labelledby="ptitle pdesc" style="max-width:100%;height:auto">
+  <title id="ptitle">夜场侧视：从台右 (3,1) 沿中排往左看</title>
+  <desc id="pdesc">中排桩高自右向左为 5（坎/出口）、3、1（洼底），左端 (0,1) 为 9。水面 3 时前两根连片，再涨 2 至 5 漫出；漫出时水深 0、2、4。</desc>
+  <rect x="0" y="0" width="1040" height="600" fill="#fbfaf6"/>
+<text x="520" y="44" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="24" font-weight="800" fill="#1f2937" text-anchor="middle" opacity="1" style="">夜场侧视 · 从台右 (3,1) 往台左看（沿中排 y=1）</text>
+<text x="520" y="72" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="14" font-weight="400" fill="#6b7280" text-anchor="middle" opacity="1" style="">手边是坎 5；往左一根是 3，再往左是洼底 1；连片后还要再涨 2，才够到这道坎</text>
+<line x1="96" y1="168" x2="96" y2="470" stroke="#94a3b8" stroke-width="1.6"/>
+<line x1="92" y1="470" x2="100" y2="470" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="84" y="475" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="12.5" font-weight="700" fill="#64748b" text-anchor="end" opacity="1" style="">0</text>
+<line x1="92" y1="438" x2="100" y2="438" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="84" y="443" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="12.5" font-weight="700" fill="#64748b" text-anchor="end" opacity="1" style="">1</text>
+<line x1="92" y1="406" x2="100" y2="406" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="92" y1="374" x2="100" y2="374" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="84" y="379" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="12.5" font-weight="700" fill="#64748b" text-anchor="end" opacity="1" style="">3</text>
+<line x1="92" y1="342" x2="100" y2="342" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="92" y1="310" x2="100" y2="310" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="84" y="315" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="12.5" font-weight="700" fill="#64748b" text-anchor="end" opacity="1" style="">5</text>
+<line x1="92" y1="278" x2="100" y2="278" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="92" y1="246" x2="100" y2="246" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="92" y1="214" x2="100" y2="214" stroke="#94a3b8" stroke-width="1.4"/>
+<line x1="92" y1="182" x2="100" y2="182" stroke="#94a3b8" stroke-width="1.4"/>
+<text x="84" y="187" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="12.5" font-weight="700" fill="#64748b" text-anchor="end" opacity="1" style="">9</text>
+<text x="60" y="200" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="middle" opacity="1" style="">桩高</text>
+<line x1="100" y1="470" x2="940" y2="470" stroke="#6b7280" stroke-width="2.2"/>
+<rect x="118" y="310" width="690" height="160" fill="#8fc0ff" fill-opacity="0.22"/>
+<line x1="118" y1="374" x2="808" y2="374" stroke="#2f7fe0" stroke-width="2.3"/>
+<text x="192" y="364" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="15" font-weight="800" fill="#1d4ed8" text-anchor="start" opacity="1" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" style="">连片水面 3</text>
+<line x1="118" y1="310" x2="808" y2="310" stroke="#c2410c" stroke-width="2.4" stroke-dasharray="9 6"/>
+<text x="192" y="300" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="15" font-weight="800" fill="#c2410c" text-anchor="start" opacity="1" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" style="">漫出水面 5</text>
+<path d="M808,310 C852,312 872,360 906,424" fill="none" stroke="#2f7fe0" stroke-width="4.5" stroke-linecap="round" opacity="0.9"/>
+<polygon points="910,432 888,422 900,408" fill="#2f7fe0"/>
+<text x="906" y="462" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="14" font-weight="800" fill="#1d4ed8" text-anchor="middle" opacity="1" style="">水翻出台沿</text>
+<rect x="123" y="182" width="54" height="288" rx="5" fill="#e9e2d0" stroke="#8a8068" stroke-width="2"/>
+<text x="150" y="170" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="14" font-weight="700" fill="#57534e" text-anchor="middle" opacity="1" style="">(0,1) 左沿桩 9</text>
+<rect x="333" y="438" width="54" height="32" rx="5" fill="#111827" stroke="#0b1220" stroke-width="2"/>
+<text x="360" y="460" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="19" font-weight="800" fill="#ffffff" text-anchor="middle" opacity="1" style="">1</text>
+<rect x="543" y="374" width="54" height="96" rx="5" fill="#c2410c" stroke="#7c2d12" stroke-width="2"/>
+<text x="570" y="398" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="19" font-weight="800" fill="#ffffff" text-anchor="middle" opacity="1" style="">3</text>
+<rect x="753" y="310" width="54" height="160" rx="5" fill="#fcd34d" stroke="#b45309" stroke-width="2"/>
+<text x="780" y="336" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="19" font-weight="800" fill="#7c2d12" text-anchor="middle" opacity="1" style="">5</text>
+<g>
+    <circle cx="780" cy="310" r="4.92" fill="#7c2d12"/>
+    <line x1="780" y1="311.64" x2="780" y2="255.88" stroke="#7c2d12" stroke-width="3.69" stroke-linecap="round"/>
+    <circle cx="780" cy="254.24" r="2.952" fill="#7c2d12"/>
+    <path d="M780,256.7 L832.48,269.82 L780,284.58 Z"
+          fill="#e11d48" stroke="#9f1239" stroke-width="1.312" stroke-linejoin="round"/>
+    <text x="797.22" y="273.92" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="13.94" font-weight="800" fill="#ffffff" text-anchor="middle" opacity="1" style="">5</text>
+  </g>
+<g stroke="#1d4ed8" stroke-width="1.8" fill="#1d4ed8">
+    <line x1="412" y1="310" x2="412" y2="438"/>
+    <polygon points="412,310 407,319 417,319"/>
+    <polygon points="412,438 407,429 417,429"/>
+    <line x1="405" y1="310" x2="419" y2="310"/>
+    <line x1="405" y1="438" x2="419" y2="438"/>
+  </g><text x="422" y="379" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="15" font-weight="800" fill="#1d4ed8" text-anchor="start" opacity="1" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" style="">水深 4</text>
+<g stroke="#1d4ed8" stroke-width="1.8" fill="#1d4ed8">
+    <line x1="622" y1="310" x2="622" y2="374"/>
+    <polygon points="622,310 617,319 627,319"/>
+    <polygon points="622,374 617,365 627,365"/>
+    <line x1="615" y1="310" x2="629" y2="310"/>
+    <line x1="615" y1="374" x2="629" y2="374"/>
+  </g><text x="632" y="347" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="15" font-weight="800" fill="#1d4ed8" text-anchor="start" opacity="1" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" style="">水深 2</text>
+<g stroke="#c2410c" stroke-width="1.8">
+  <line x1="700" y1="374" x2="700" y2="310"/>
+  <polygon points="700,374 695,383 705,383" fill="#c2410c" stroke="none"/>
+  <polygon points="700,310 695,301 705,301" fill="#c2410c" stroke="none"/>
+  <line x1="693" y1="374" x2="707" y2="374"/>
+  <line x1="693" y1="310" x2="707" y2="310"/>
+</g>
+<text x="700" y="404" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="15" font-weight="800" fill="#c2410c" text-anchor="middle" opacity="1" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" style="">再涨 2</text>
+<text x="884" y="290" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="14" font-weight="800" fill="#9f1239" text-anchor="middle" opacity="1" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" style="">坎顶水深 0（干坎）</text>
+<text x="150" y="500" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="15" font-weight="800" fill="#334155" text-anchor="middle" opacity="1" style="">x=0</text>
+<text x="150" y="521" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="middle" opacity="1" style="">左沿 9，一直干着</text>
+<text x="360" y="500" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="15" font-weight="800" fill="#334155" text-anchor="middle" opacity="1" style="">x=1</text>
+<text x="360" y="521" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="middle" opacity="1" style="">洼底，桩高 1</text>
+<text x="570" y="500" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="15" font-weight="800" fill="#334155" text-anchor="middle" opacity="1" style="">x=2</text>
+<text x="570" y="521" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="middle" opacity="1" style="">桩高 3</text>
+<text x="780" y="500" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="15" font-weight="800" fill="#334155" text-anchor="middle" opacity="1" style="">x=3</text>
+<text x="780" y="521" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="13" font-weight="400" fill="#6b7280" text-anchor="middle" opacity="1" style="">右沿坎，桩高 5</text>
+<text x="520" y="560" font-family="'Noto Sans SC','Noto Sans CJK SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei',sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="middle" opacity="1" style="">近处 y=0 与远处 y=2 的桩高都是 9，比水面高；水连成片后还要再涨 2 才够到 (3,1) 这道坎，涨够之前右沿是干的。</text>
+</svg>
